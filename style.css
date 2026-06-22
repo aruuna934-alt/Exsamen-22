@@ -1,0 +1,49 @@
+
+.box{
+  width: 250px;
+  padding: 30px;
+  border: 2px solid black;
+}
+
+#inp{
+  width: 100px;
+  height: 30px;
+}
+
+#btn{
+  margin-top: 10px;
+  padding: 10px 20px;
+}
+
+#result{
+  width: 200px;
+  height: 100px;
+  margin-top: 20px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+
+.miniBox{
+  width: 220px;
+  padding: 10px;
+  border: 2px solid black;
+}
+
+#miniInp{
+  width: 120px;
+  height: 30px;
+}
+
+#miniBtn{
+  padding: 5px 10px;
+}
+
+#miniText{
+  margin-top: 10px;
+  font-size: 18px;
+}
